@@ -451,7 +451,7 @@ const AudioEditor = () => {
             onClose={() => setShowEffects(false)}
             audioContext={audioContextRef.current}
           />
-        </div>
+        )}
       </div>
 
       {/* Status Bar */}
